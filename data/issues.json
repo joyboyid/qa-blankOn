@@ -1,5 +1,14 @@
 [
   {
+    "created_at": "2026-12-03T02:35:21Z",
+    "html_url": "https://github.com/BlankOn/blankon-linux/issues/166",
+    "labels": [],
+    "number": 166,
+    "state": "open",
+    "title": "UserPass cant login back after away (install mode)",
+    "updated_at": "2026-12-03T06:39:24Z"
+  },
+  {
     "created_at": "2026-11-21T16:35:11Z",
     "html_url": "https://github.com/BlankOn/blankon-linux/issues/165",
     "labels": [],
