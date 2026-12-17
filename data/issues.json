@@ -1,5 +1,23 @@
 [
   {
+    "created_at": "2026-12-17T11:52:13Z",
+    "html_url": "https://github.com/BlankOn/blankon-linux/issues/174",
+    "labels": [],
+    "number": 174,
+    "state": "open",
+    "title": "[XFCE] Panel stays dark when Dark mode is disabled",
+    "updated_at": "2026-12-17T11:52:13Z"
+  },
+  {
+    "created_at": "2026-12-17T11:38:58Z",
+    "html_url": "https://github.com/BlankOn/blankon-linux/issues/173",
+    "labels": [],
+    "number": 173,
+    "state": "open",
+    "title": "[XFCE] BlankOn logo button stays horizontal and clipped when panel is in vertical mode",
+    "updated_at": "2026-12-17T11:38:58Z"
+  },
+  {
     "created_at": "2026-12-16T08:15:29Z",
     "html_url": "https://github.com/BlankOn/blankon-linux/issues/172",
     "labels": [],
